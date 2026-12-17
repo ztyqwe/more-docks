@@ -1,0 +1,45 @@
+# More Docks
+
+**A real Dock on every display of your Mac.** Click an app in a screen's Dock, and its windows come to that screen.
+
+This repository holds the public **changelog** and **issue tracker** for More Docks. The app itself is closed source.
+
+- Website and download: https://moredocks.kitpear.com
+- Guides: https://moredocks.kitpear.com/guides/
+- Press kit: https://moredocks.kitpear.com/press/
+
+## What it does
+
+- **A Dock on each display.** Each Dock stays put on its own screen instead of jumping between monitors.
+- **Click where you want it.** Clicking an app in a display's Dock brings its windows to that display. Shift-click brings all of its windows.
+- **A ⌘Tab switcher for each display.** It shows the windows on the screen you are working on.
+- **Minimized windows show as tiles**, the same way the macOS Dock shows them.
+- **Behaves like the macOS Dock.** Magnification, drag to reorder, drag the separator to resize, and the quit animation all work as they do in the macOS Dock.
+- **Survives unplugging, sleep and reconnecting.** Each Dock comes back in the same place.
+- **One click restores the macOS Dock**, exactly as you had it.
+
+## Trust
+
+- Notarized by Apple.
+- **Zero telemetry.** The app sends no analytics or usage data. Update checks go to the appcast on the website.
+- Needs Accessibility (window control) to move windows. Screen Recording is optional and only used for window previews, which never leave your Mac.
+
+## Price
+
+$14.99 once, for up to 3 Macs, with free updates for every 1.x version. 10-day free trial, with a full refund within 14 days of purchase. Payments are handled by Paddle.
+
+Requires a Mac with Apple silicon.
+
+## Reporting a bug or asking for a feature
+
+Open an issue with the templates in this repository, or email support@kitpear.com.
+
+For a bug, please include:
+- your More Docks version (menu bar icon › About);
+- your macOS version;
+- how your displays are arranged;
+- the steps that show the problem.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
