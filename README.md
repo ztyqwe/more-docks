@@ -12,7 +12,7 @@ This repository holds the public **changelog** and **issue tracker** for More Do
 
 - **A Dock on each display.** Each Dock stays put on its own screen instead of jumping between monitors.
 - **Click where you want it.** Clicking an app in a display's Dock brings its windows to that display. Shift-click brings all of its windows.
-- **A ⌘Tab switcher for each display.** It shows the windows on the screen you are working on.
+- **A window switcher for each display.** Use ⌥Tab, or let it replace ⌘Tab. It shows the windows on the screen you are working on.
 - **Minimized windows show as tiles**, the same way the macOS Dock shows them.
 - **Behaves like the macOS Dock.** Magnification, drag to reorder, drag the separator to resize, and the quit animation all work as they do in the macOS Dock.
 - **Survives unplugging, sleep and reconnecting.** Each Dock comes back in the same place.
@@ -28,7 +28,7 @@ This repository holds the public **changelog** and **issue tracker** for More Do
 
 $14.99 once, for up to 3 Macs, with free updates for every 1.x version. 10-day free trial, with a full refund within 14 days of purchase. Payments are handled by Paddle.
 
-Requires a Mac with Apple silicon.
+Requires a Mac with Apple silicon and macOS 14.4 Sonoma or later.
 
 ## Reporting a bug or asking for a feature
 

@@ -2,6 +2,52 @@
 
 Release notes for More Docks, newest first. The app updates itself from its menu (Check for Updates…). Downloads: https://moredocks.kitpear.com
 
+## 1.3.7 (build 215)
+
+### Fixes
+
+- Fixed a launching app icon appearing near the top-left of the screen on stacked displays.
+- Hidden, clipped, or collapsed Docks no longer display launch bounce overlays while tucked away.
+
+## 1.3.6 (build 214)
+
+### macOS 14.4 Sonoma
+
+- More Docks now runs on macOS 14.4 Sonoma or later on Apple silicon Macs. On macOS 14 and 15, Docks use translucent material and hide the macOS 26 Liquid Glass option.
+
+### Fixes
+
+- Fixed right-click menus appearing empty and prevented a rounded-corner crash in small menu panels on macOS 14.
+- Refreshed bottom Dock placement immediately after hiding or restoring the macOS Dock.
+
+## 1.3.5 (build 213)
+
+### macOS 27.3
+
+- On macOS 27.3, allowing More Docks to work with windows shows a red warning. The welcome page now says this is expected and what to choose, and Settings › About explains each option.
+
+### Fix
+
+- Activity Monitor now shows More Docks instead of an old internal name.
+
+## 1.3.4 (build 212)
+
+### Closer to the macOS Dock
+
+- With Glass effect set to Follow System in Dark Mode, the Dock’s edges now look like the macOS Dock’s: a soft light line along the long sides and soft ends, instead of a hard dark or bright frame.
+- The Dock’s corners are rounder, matching the macOS Dock.
+
+### Fixes
+
+- The menu from the More Docks icon in the menu bar now opens right under the menu bar, lined up with the icon.
+- If you move the pointer back to an auto-hiding Dock while it is still hiding, its glass no longer comes up short along one edge.
+
+## 1.3.3 (build 211)
+
+### Fix
+
+- When you open several apps at once, every bouncing icon now stays above the Dock instead of being partly hidden behind it.
+
 ## 1.3.2 (build 210)
 
 ### Fix
