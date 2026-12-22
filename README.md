@@ -6,6 +6,10 @@ This repository holds the public **changelog** and **issue tracker** for More Do
 
 - Website and download: https://moredocks.kitpear.com
 - Guides: https://moredocks.kitpear.com/guides/
+  - [What macOS can do about a Dock on both monitors](https://moredocks.kitpear.com/guides/show-dock-on-second-monitor-mac.html)
+  - [Windows open on the wrong monitor](https://moredocks.kitpear.com/guides/mac-app-opens-on-wrong-monitor.html)
+  - [The Dock keeps moving between monitors](https://moredocks.kitpear.com/guides/mac-dock-keeps-moving-between-monitors.html)
+  - [Mac Dock apps for multiple monitors, compared](https://moredocks.kitpear.com/guides/best-dock-apps-for-mac.html)
 - Press kit: https://moredocks.kitpear.com/press/
 
 ## What it does
