@@ -25,7 +25,7 @@ This repository holds the public **changelog** and **issue tracker** for More Do
 ## Trust
 
 - Notarized by Apple.
-- **Zero telemetry.** The app sends no analytics or usage data. Update checks go to the appcast on the website.
+- **Usage statistics are off unless you allow them**, and never include app names, window titles or file names. Update checks go to the appcast on the website.
 - Needs Accessibility (window control) to move windows. Screen Recording is optional and only used for window previews, which never leave your Mac.
 
 ## Price
