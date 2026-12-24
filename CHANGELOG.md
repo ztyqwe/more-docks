@@ -2,6 +2,41 @@
 
 Release notes for More Docks, newest first. The app updates itself from its menu (Check for Updates…). Downloads: https://moredocks.kitpear.com
 
+## 1.3.10 (build 218)
+
+### Fixes
+
+- The Dock now slides away and its icons shrink in one smooth motion when the pointer leaves, just like the macOS Dock. The icon’s name fades out along with it.
+- Move the pointer out of the Dock along the edge of the screen and the Dock stays put. It hides once the pointer leaves the edge.
+
+## 1.3.9 (build 217)
+
+### New
+
+- The Dock now uses Apple’s Liquid Glass and looks much closer to the macOS Dock. We’ve tried it on macOS 27. macOS 26 uses the same material, but we haven’t tried it there yet. macOS 14 and 15 keep the translucent look.
+- On macOS 27, Calendar, Clock and Trash have a new look that fits in with the macOS Dock.
+- Setup now ends with a quick try: click an app in the Dock and see its window come to the display you clicked.
+- More Docks asks once whether you want to share anonymous usage statistics. They stay off unless you allow them, and never include app names, window titles or file names.
+
+### Fixes
+
+- The dark edges on both sides of the Dock are gone.
+- Icons shrink back more smoothly when the pointer leaves the Dock.
+- On small screens, a Dock at the bottom no longer covers the Allow button in System Settings. It steps aside until you’re done.
+- If More Docks is forced to quit, the macOS Dock comes back, and your choice to hide it is kept for the next time More Docks opens.
+- If you take the permission away while More Docks uses ⌘Tab, ⌘Tab goes back to macOS.
+- During setup, the steps stay readable next to System Settings on narrow screens and return to the full page when you close System Settings.
+
+## 1.3.8 (build 216)
+
+### Fixes
+
+- On macOS 27.3 and later, setup now has a page with the exact steps for allowing window control, and it stays beside System Settings while you follow them.
+- If only some apps are allowed, More Docks now says so and shows how to allow all of them. It used to show “Allowed”.
+- If you clicked Choose Apps for More Docks on macOS 27.3, open More Docks’ Settings and follow the steps there to allow all apps.
+- A Dock no longer floats above the bottom edge after the macOS Dock is hidden.
+- The first tips no longer cover the Dock.
+
 ## 1.3.7 (build 215)
 
 ### Fixes
