@@ -2,6 +2,21 @@
 
 Release notes for More Docks, newest first. The app updates itself from its menu (Check for Updates…). Downloads: https://moredocks.kitpear.com
 
+## 1.3.11 (build 219)
+
+### New
+
+- With hover previews on, minimized windows are listed too. Click one to restore just that window.
+- Full-screen settings now have two switches: tuck the Dock away until you move to the screen edge, or never show it. Your earlier choice is kept.
+
+### Fixes
+
+- In full-screen apps the Dock comes out sooner when you move the pointer to the screen edge. Just brushing the edge doesn’t bring it up.
+- Fixed the Dock staying unavailable for a while after you leave full screen, and a few other cases where it might not come out.
+- The Dock stutters less as it slides out, including while an app is opening. Clicking again while an app is still starting doesn’t open it twice.
+- The pointer can now move across the space just above the icons without the Dock thinking it has left.
+- Removed the square gray corners around the preview panel.
+
 ## 1.3.10 (build 218)
 
 ### Fixes
